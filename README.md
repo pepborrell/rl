@@ -1,6 +1,10 @@
-# rl
-Resources gathered while I learn about RL.
+# Reinforcement Learning Notes
 
-As of now, it contains the notes I took while watching [David Silver's course](https://youtube.com/playlist?list=PLqYmG7hTraZBiG_XpjnPrSNw-1XQaM_gB), as well as some very basic experiments.
+> **Read online:** [pepborrell.github.io/rl](https://pepborrell.github.io/rl/)
 
-The notes can be freely accessed and read in an appropriate format [on this website](https://pepborrell.github.io/rl/)
+Structured lecture notes covering all 10 lectures of [David Silver's UCL Reinforcement Learning course](https://youtube.com/playlist?list=PLqYmG7hTraZBiG_XpjnPrSNw-1XQaM_gB) (MDPs, dynamic programming, model-free prediction & control, value function approximation, policy gradients, and exploration/exploitation), along with introductory notebook experiments.
+
+## Contents
+
+- `dsrl/` — Markdown and HTML notes for Lectures 1–10 (published via GitHub Pages).
+- `notebooks/` — Small exploratory RL experiments.
